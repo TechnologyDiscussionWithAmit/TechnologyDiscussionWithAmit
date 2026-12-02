@@ -18,7 +18,7 @@ I am a visually impaired screen reader user from Delhi, India. I make free Hindi
 
 ## Repositories
 
-- [screen-reader-coding-tutorials-hindi](https://github.com/AmitKumarDelhi-a11y/screen-reader-coding-tutorials-hindi): list of my Hindi HTML, Python and VS Code videos made for JAWS/NVDA users
+- [screen-reader-coding-tutorials-hindi](https://github.com/TechnologyDiscussionWithAmit/screen-reader-coding-tutorials-hindi): list of my Hindi HTML, Python and VS Code videos made for JAWS/NVDA users
 
 ## Contact
 
